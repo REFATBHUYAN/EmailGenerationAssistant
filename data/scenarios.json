@@ -1,0 +1,162 @@
+[
+  {
+    "id": "S01",
+    "name": "Follow up after client meeting",
+    "request": {
+      "intent": "Follow up after a project kickoff meeting",
+      "key_facts": [
+        "We agreed the design phase will finish by March 14",
+        "I will share the meeting notes by tomorrow",
+        "Next check-in is scheduled for Monday at 10am"
+      ],
+      "tone": "formal",
+      "sender": "Priya Nair",
+      "recipient": "the client team"
+    },
+    "reference_email": "Subject: Kickoff follow-up and next steps\n\nDear team,\n\nThank you for a productive kickoff meeting today. It was valuable to align on goals and timelines together.\n\nTo confirm what we discussed: the design phase will be completed by March 14. I will circulate the full meeting notes by tomorrow so everyone has a shared record of the decisions made. Our next check-in is scheduled for Monday at 10am.\n\nPlease let me know if any of these points need adjustment. I look forward to working closely with you on this.\n\nBest regards,\nPriya Nair"
+  },
+  {
+    "id": "S02",
+    "name": "Request proposal details from vendor",
+    "request": {
+      "intent": "Request additional details about a vendor's proposal",
+      "key_facts": [
+        "We need a breakdown of implementation costs",
+        "Please confirm the expected go-live date",
+        "We require references from two similar clients"
+      ],
+      "tone": "formal",
+      "sender": "David Okoye",
+      "recipient": "the vendor account manager"
+    },
+    "reference_email": "Subject: Request for additional proposal details\n\nDear Account Manager,\n\nThank you for sending through your proposal, which we are currently reviewing.\n\nBefore we proceed, we would appreciate some further detail. Could you please provide a breakdown of the implementation costs, confirm the expected go-live date, and share references from two clients with similar requirements to ours?\n\nThis information will help us complete our evaluation promptly. We look forward to your response.\n\nKind regards,\nDavid Okoye"
+  },
+  {
+    "id": "S03",
+    "name": "Apologize for shipping delay",
+    "request": {
+      "intent": "Apologize to a customer for a delayed shipment",
+      "key_facts": [
+        "The order was delayed by a warehouse issue",
+        "It will now arrive by Friday",
+        "We have added a 15% discount on the next order as an apology"
+      ],
+      "tone": "empathetic",
+      "sender": "Customer Care, Brightwell",
+      "recipient": "the customer"
+    },
+    "reference_email": "Subject: An update on your order — and our apologies\n\nHello,\n\nI'm truly sorry for the delay with your recent order. A warehouse issue on our side held things up, and I completely understand how frustrating it is to be left waiting.\n\nThe good news is that your order is now on its way and will arrive by Friday. To make up for the inconvenience, we've also added a 15% discount to your next order.\n\nThank you for your patience and for sticking with us. If there's anything else I can do, please just reply to this email.\n\nWarm regards,\nThe Brightwell Customer Care Team"
+  },
+  {
+    "id": "S04",
+    "name": "Urgent server outage notification",
+    "request": {
+      "intent": "Notify engineering stakeholders of an active production outage",
+      "key_facts": [
+        "The payments service has been down since 14:20 UTC",
+        "Engineers are actively investigating the root cause",
+        "We will post the next update within 30 minutes"
+      ],
+      "tone": "urgent",
+      "sender": "Incident Commander",
+      "recipient": "engineering stakeholders"
+    },
+    "reference_email": "Subject: [P1] Payments service outage — active incident\n\nTeam,\n\nWe have an active P1 incident. The payments service has been down since 14:20 UTC and customers cannot complete transactions.\n\nEngineers are investigating the root cause right now and treating this as the top priority. No action is needed from you yet; please keep this thread clear for responders.\n\nWe will post the next update within 30 minutes, or sooner if status changes.\n\nIncident Commander"
+  },
+  {
+    "id": "S05",
+    "name": "Casual team lunch invite",
+    "request": {
+      "intent": "Invite the team to a casual celebration lunch",
+      "key_facts": [
+        "We are celebrating shipping the v2 release",
+        "Lunch is on Thursday at noon at The Garden Cafe",
+        "Lunch is on the company"
+      ],
+      "tone": "casual",
+      "sender": "Sam",
+      "recipient": "the team"
+    },
+    "reference_email": "Subject: We shipped v2 — lunch on us! 🎉\n\nHey everyone,\n\nWe did it — v2 is out the door! Huge thanks for all the late nights and hard work that got us here.\n\nLet's celebrate properly: team lunch on Thursday at noon at The Garden Cafe. And yes, it's on the company, so come hungry.\n\nHope to see you all there!\n\nSam"
+  },
+  {
+    "id": "S06",
+    "name": "Politely decline a vendor offer",
+    "request": {
+      "intent": "Decline a vendor's offer while keeping the relationship open",
+      "key_facts": [
+        "We have decided to go with another provider for now",
+        "The decision came down to budget constraints this quarter",
+        "We would like to revisit the conversation next year"
+      ],
+      "tone": "polite and professional",
+      "sender": "Maria Costa",
+      "recipient": "the vendor"
+    },
+    "reference_email": "Subject: Update on our decision\n\nDear team,\n\nThank you for the time and effort you put into your proposal — it was genuinely impressive, and the conversations were a pleasure.\n\nAfter careful consideration, we have decided to go with another provider for now. The decision came down primarily to budget constraints this quarter rather than any shortcoming on your side.\n\nI would very much like to revisit this conversation next year, as I can see real potential in working together. Thank you again, and I hope we stay in touch.\n\nBest regards,\nMaria Costa"
+  },
+  {
+    "id": "S07",
+    "name": "Request a deadline extension",
+    "request": {
+      "intent": "Ask a manager for a short extension on a deliverable",
+      "key_facts": [
+        "The market analysis report is due Friday",
+        "I need until Tuesday to incorporate the new Q4 data",
+        "The extra time will materially improve the accuracy of the findings"
+      ],
+      "tone": "respectful and professional",
+      "sender": "Tom",
+      "recipient": "the manager"
+    },
+    "reference_email": "Subject: Request for a short extension on the market analysis\n\nHi,\n\nI wanted to flag something on the market analysis report, which is currently due Friday.\n\nThe new Q4 data has just become available, and incorporating it properly would meaningfully improve the accuracy of the findings. To do that well, I would need until Tuesday.\n\nI'm happy to share what I have so far in the meantime if that's helpful. Would a Tuesday deadline work for you?\n\nThank you for considering it.\n\nBest,\nTom"
+  },
+  {
+    "id": "S08",
+    "name": "Thank a mentor",
+    "request": {
+      "intent": "Thank a mentor for their guidance",
+      "key_facts": [
+        "Their advice helped me land the senior engineer role",
+        "I especially valued the mock interview sessions",
+        "I would love to take them to coffee to say thanks"
+      ],
+      "tone": "warm and sincere",
+      "sender": "Lena",
+      "recipient": "the mentor"
+    },
+    "reference_email": "Subject: Thank you\n\nHi,\n\nI wanted to share some good news and, more importantly, to say thank you. I got the senior engineer role — and I genuinely don't think I would have without your guidance.\n\nThe mock interview sessions made the biggest difference; they turned something I dreaded into something I felt ready for. I'm so grateful you gave me your time.\n\nCould I take you to coffee soon to say thanks properly? I'd love to catch up.\n\nWith gratitude,\nLena"
+  },
+  {
+    "id": "S09",
+    "name": "Announce a price increase",
+    "request": {
+      "intent": "Inform customers of an upcoming subscription price increase",
+      "key_facts": [
+        "Prices will rise by 8% starting May 1",
+        "The increase funds new features including advanced analytics",
+        "Existing annual plans are locked in at current rates until renewal"
+      ],
+      "tone": "professional and reassuring",
+      "sender": "The Northwind Team",
+      "recipient": "customers"
+    },
+    "reference_email": "Subject: An update to our pricing on May 1\n\nHello,\n\nWe're writing to let you know about an upcoming change to your subscription. Starting May 1, prices will increase by 8%.\n\nWe don't make changes like this lightly. This adjustment directly funds new features we're building for you, including advanced analytics. If you're on an annual plan, your current rate is locked in until your next renewal, so nothing changes for you right away.\n\nThank you for being a valued customer. As always, we're here if you have any questions.\n\nWarm regards,\nThe Northwind Team"
+  },
+  {
+    "id": "S10",
+    "name": "Reschedule an interview",
+    "request": {
+      "intent": "Reschedule a candidate's interview due to a conflict",
+      "key_facts": [
+        "The original interview was set for Wednesday at 3pm",
+        "An unavoidable conflict has come up on our side",
+        "We can offer Thursday at 11am or Friday at 2pm instead"
+      ],
+      "tone": "apologetic and professional",
+      "sender": "Recruiting, Halcyon",
+      "recipient": "the candidate"
+    },
+    "reference_email": "Subject: Rescheduling your interview\n\nHi,\n\nThank you again for your interest in joining us. I'm sorry to do this, but an unavoidable conflict has come up on our side and we need to move your interview, which was set for Wednesday at 3pm.\n\nWould either Thursday at 11am or Friday at 2pm work for you instead? If neither is convenient, just let me know and we'll find a time that does.\n\nApologies for the change, and thank you for your flexibility.\n\nBest regards,\nThe Halcyon Recruiting Team"
+  }
+]
